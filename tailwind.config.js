@@ -1,0 +1,1 @@
+module.exports = { content: ['./src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { burgundy: '#5A1028', wine: '#751C39', cream: '#F5F0E9', beige: '#E9DFD0' }, fontFamily: { serif: ['Georgia', 'serif'] } } }, plugins: [] }
