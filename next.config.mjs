@@ -2,7 +2,7 @@
 import { Module } from 'node:module';
 
 const development = process.env.NODE_ENV === 'development';
-let distDir = '.next-local';
+let distDir = '.next';
 
 if (development) {
   // OneDrive exposes generated files as reparse points; Next dev cannot read those manifests.
